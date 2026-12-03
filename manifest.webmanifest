@@ -1,0 +1,18 @@
+{
+  "name": "NovaX Music",
+  "short_name": "NovaX Music",
+  "description": "Miku-neon music hub for YouTube and Spotify",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061117",
+  "theme_color": "#07151b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
